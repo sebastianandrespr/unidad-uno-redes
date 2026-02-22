@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Unidad Uno – Generalidades de redes de datos y arquitectura web</title>
+
+    <!-- Tailwind CSS v3 CDN -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <!-- Estilos Personalizados -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+
+    <!-- Lógica y Configuración -->
+    <script src="assets/js/main.js?v=1.0.1" defer></script>
+</head>
+
+<body class="min-h-screen flex flex-col">
+    <!-- BEGIN: MainHeader -->
+    <header class="w-full border-b border-gray-200 bg-white sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex flex-col md:flex-row justify-between items-center">
+            <!-- University Branding -->
+            <div class="flex items-center space-x-4" data-purpose="university-logo">
+                <img alt="UFPS Logo" class="h-16 object-contain"
+                    src="https://ww2.ufps.edu.co/public/imagenes/template/header/03d8bc5aeb68472006822913303ff7af.png" />
+                <div class="hidden sm:block border-l border-gray-300 pl-4">
+                    <h1 class="text-sm font-bold text-brand-red uppercase leading-tight">Universidad<br />Francisco de
+                        Paula<br />Santander</h1>
+                    <p class="text-[10px] text-gray-500 italic">Vigilada Mineducación</p>
+                </div>
+            </div>
+            <!-- Department Branding -->
+            <div class="mt-4 md:mt-0 text-right flex items-center space-x-4" data-purpose="department-info">
+                <div class="text-right">
+                    <h2 class="text-lg font-semibold text-gray-700">Programa de Ingeniería de Sistemas</h2>
+                    <p class="text-xs text-brand-red font-bold">Acreditado de Alta Calidad</p>
+                    <p class="text-[10px] text-gray-400">"Educación y Tecnología con Compromiso Social"</p>
+                </div>
+                <img alt="Program Logo" class="h-16 object-contain"
+                    src="https://ingsistemas.cloud.ufps.edu.co/wp-content/uploads/2023/10/logo-ing-sistemas.png" />
+            </div>
+        </div>
+    </header>
+    <!-- END: MainHeader -->
+
+    <!-- BEGIN: MainLayout -->
+    <div class="flex-grow flex flex-col md:flex-row container mx-auto px-4 py-8 gap-8 relative overflow-hidden">
+        <!-- Watermark Background Element -->
+        <img alt="" aria-hidden="true" class="watermark"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBV2_sIs5Re7eLWtt4EZvr-MtpRhiDfriLTmUMlxLu6wyGvWeNfT5aL3YBKDH6zKt6OZdju89Ru1BHRq0II_fVmlTiR1EurRRdY6I9CjRKp30HxlpTrTdpqwPjxXDVKdlClRQBAiffgfhyLMPByaDexbToDX5FF5wbLXCxsawsY_ZkEumPIwwp-85jBiCEcVryEJa6FdEC94qNglMy6Xqz5mUMULFzrnsH4EkKnsbYaC4fDCCVagRs70BFTdb3g9JxAQWkDXvkSarY" />
+
+        <!-- BEGIN: SidebarMenu -->
+        <aside class="w-full md:w-72 flex-shrink-0 z-10" data-purpose="navigation-sidebar">
+            <nav class="bg-white rounded-eight shadow-sm border border-gray-100 overflow-hidden sticky top-24">
+                <div class="p-4 bg-brand-red text-white font-bold flex items-center justify-between">
+                    <span>Estructura del Curso</span>
+                    <span class="text-xs opacity-75">Unidad 1</span>
+                </div>
+                <div id="sidebar-nav" class="py-2 max-h-[70vh] overflow-y-auto custom-scrollbar">
+                    <!-- Navigation will be generated dynamically or kept here -->
+                    <div class="px-4 py-2">
+                        <a href="#inicio"
+                            class="nav-link block px-4 py-2 text-sm font-semibold text-gray-700 hover:bg-gray-50 hover:text-brand-red rounded-lg transition-all flex items-center group">
+                            <span class="mr-3 group-hover:scale-110 transition-transform">🏠</span> Inicio
+                        </a>
+                    </div>
+
+                    <div class="px-4 py-1">
+                        <h4 class="px-4 py-2 text-[10px] font-bold text-gray-400 uppercase tracking-widest">Tema 1:
+                            Redes</h4>
+                        <ul class="space-y-1">
+                            <li><a href="#introduccion-al-internet"
+                                    class="nav-link block px-4 py-2 text-sm text-gray-600 hover:bg-gray-50 hover:text-brand-red rounded-lg transition-all">Introducción
+                                    al Internet</a></li>
+                            <li><a href="#historia-breve"
+                                    class="nav-link block px-4 py-2 text-sm text-gray-600 hover:bg-gray-50 hover:text-brand-red rounded-lg transition-all">Historia
+                                    breve</a></li>
+                            <li><a href="#direccion-ip"
+                                    class="nav-link block px-4 py-2 text-sm text-gray-600 hover:bg-gray-50 hover:text-brand-red rounded-lg transition-all">Dirección
+                                    IP</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="px-4 py-1">
+                        <h4 class="px-4 py-2 text-[10px] font-bold text-gray-400 uppercase tracking-widest">Tema 2:
+                            Arquitectura</h4>
+                        <ul class="space-y-1">
+                            <li><a href="#modelo-osi"
+                                    class="nav-link block px-4 py-2 text-sm text-gray-600 hover:bg-gray-50 hover:text-brand-red rounded-lg transition-all">Modelo
+                                    OSI</a></li>
+                            <li><a href="#modelo-tcp-ip"
+                                    class="nav-link block px-4 py-2 text-sm text-gray-600 hover:bg-gray-50 hover:text-brand-red rounded-lg transition-all">Modelo
+                                    TCP/IP</a></li>
+                            <li><a href="#arquitectura-cliente-servidor"
+                                    class="nav-link block px-4 py-2 text-sm text-gray-600 hover:bg-gray-50 hover:text-brand-red rounded-lg transition-all">Cliente-Servidor</a>
+                            </li>
+                            <li><a href="#arquitectura-de-tres-capas"
+                                    class="nav-link block px-4 py-2 text-sm text-gray-600 hover:bg-gray-50 hover:text-brand-red rounded-lg transition-all">3
+                                    Capas</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="px-4 py-1">
+                        <h4 class="px-4 py-2 text-[10px] font-bold text-gray-400 uppercase tracking-widest">Tema 3:
+                            Protocolos</h4>
+                        <ul class="space-y-1">
+                            <li><a href="#http"
+                                    class="nav-link block px-4 py-2 text-sm text-gray-600 hover:bg-gray-50 hover:text-brand-red rounded-lg transition-all">Protocolo
+                                    HTTP</a></li>
+                            <li><a href="#puertos-de-red"
+                                    class="nav-link block px-4 py-2 text-sm text-gray-600 hover:bg-gray-50 hover:text-brand-red rounded-lg transition-all">Puertos
+                                    de red</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="px-4 py-1 pb-4">
+                        <h4 class="px-4 py-2 text-[10px] font-bold text-gray-400 uppercase tracking-widest">Tema 4: Web
+                        </h4>
+                        <ul class="space-y-1">
+                            <li><a href="#world-wide-web-www"
+                                    class="nav-link block px-4 py-2 text-sm text-gray-600 hover:bg-gray-50 hover:text-brand-red rounded-lg transition-all">World
+                                    Wide Web</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </aside>
+        <!-- END: SidebarMenu -->
+
+        <!-- BEGIN: MainContent -->
+        <main id="main-content"
+            class="flex-grow z-10 bg-white rounded-xl shadow-sm border border-gray-100 p-8 min-h-[60vh] animate-fade-in">
+            <!-- Content will be injected here dynamically -->
+            <div class="flex items-center justify-center h-full">
+                <div class="animate-pulse text-gray-300">Cargando contenido...</div>
+            </div>
+        </main>
+        <!-- END: MainContent -->
+    </div>
+    <!-- END: MainLayout -->
+
+    <!-- BEGIN: Footer -->
+    <footer class="mt-auto border-t-8 border-brand-red bg-white pt-6 pb-8" data-purpose="institutional-footer">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center">
+            <!-- Footer Icons/Logos -->
+            <div class="flex items-center space-x-6 mb-4 md:mb-0">
+                <img alt="Icon 1" class="h-10 opacity-60"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3bB4xG5ncAIlUEQlskCOSDhc8NOey48E4utxP_mnzyiKPxayX2adgUhADAlCl_CNQkAC8I8muvOkcht_4yvngiNIB_JrhLlDk8-4Otauo2L1vea-qhjnblnB-85CR-0e5T1SRfDmR57nF7T5fvpiqrwO4H1ZQcx78Hn70nPR_HAb27apFTZf-Z7fSWu5ZEs6bizHNYgFr5UqNyqSIGws8zRbxawahFe9b0_PRhs5IIM0x7sPUkaSjo8cguD0RQrcBbSBYyW-0zNo" />
+                <img alt="Icon 2" class="h-10 opacity-60"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8VOOWr0R4nRcnquW0LVhFOxvf_Gs4UJtpOuTKC-6J4W7bkf9LlvfrqUiMqKe748v5P2yB1OV-VfCL-xLUyfEoTwtWeqn2Wf11ak35tRwXDaw7NWWiWAaGCyKKyVj6wPNKU3SyVHCN7GgqeZ5_MUMsxugU6eIFRV2PeQjSRTmLvcS-HqzfM75WhGhWxzAfpgLPcBQ8cEjKuGiGDGXqMSv6Cv02FtmG4KnVjmigU3H6tqED7PDY75M7L4JrN5caQ94P-wdo0Ws6WFA" />
+                <img alt="Icon 3" class="h-10 opacity-60"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYPOfkVLc5ahqXOxvxM4UDpUpi_ZY7tcIRL3k9gf2_5M84lJL3cfbFckP21waaC8y06cxD5_GKI2E4zRGUSzaPYg9yKq-RMzDiRyiLzM9LDO4bUOjChtR_qOsktRPcmVi3ZhM10zvPQycRunYtjKBZafqWno3pDt3mQLvcYZr0nghB-2JxCHW9DTy_iBqircdtaIkeDlti54VBry1HnLIllhaFtzirXxGLt45HxxNHCWuwDn8xZRdJVew8WEv8Oq4iGaPdCNf3vH8" />
+                <span class="text-brand-red font-bold italic text-sm">Pro – Media 2.0</span>
+            </div>
+            <!-- Accreditation Seals -->
+            <div class="flex items-center">
+                <div class="text-right mr-4 hidden sm:block">
+                    <p class="text-[10px] text-gray-500 font-bold uppercase">Institución Sujeta a Inspección y
+                        Vigilancia por el Ministerio de Educación Nacional</p>
+                </div>
+                <div
+                    class="relative flex items-center justify-center w-20 h-20 rounded-full border-2 border-brand-red p-1">
+                    <div class="text-center">
+                        <p class="text-[8px] font-bold leading-none">ACREDITACIÓN DE</p>
+                        <p class="text-[10px] font-black text-brand-red leading-none">ALTA CALIDAD</p>
+                        <hr class="border-t border-brand-red my-0.5" />
+                        <p class="text-[7px] font-bold leading-none">MI COMPROMISO</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- END: Footer -->
+</body>
+
+</html>
