@@ -21,4 +21,4 @@ Plataforma educativa interactiva diseñada como una SPA (Single Page Application
 - `/assets/css/styles.css`: Estilos personalizados y animaciones.
 
 ## 👨‍🏫 Autoría
-Proyecto desarrollado para la asignatura de Ingeniería de Sistemas - UFPS.
+Proyecto desarrollado para la asignatura de Programación Web, Ingeniería de Sistemas - UFPS.
